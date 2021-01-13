@@ -9,9 +9,8 @@
 
 
 
-(SL. No) (place)(day) 
-(,,,,)  (,,,,,) (,,,,) 
-
-(1)(hubli) (18292o
-(2)(koppala) (pwisu) 
+|slno|place|date|
+|------|----|----|
+|1|hubli|೦೧/೦೯/೪೦೦|
+|2|koppal|೦೯/೦೯/୭೦೦|
 
